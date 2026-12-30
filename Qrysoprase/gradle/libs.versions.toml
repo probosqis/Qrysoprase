@@ -15,7 +15,7 @@
 #
 
 [versions]
-kotlin = "2.2.0"
+kotlin = "2.5.0"
 android-plugin = "8.7.0"
 compose-jb = "1.7.3"
 
